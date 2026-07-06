@@ -9,7 +9,7 @@ Focused server-side examples for building Hunyuan 3D 3.1 text-to-3D and image-to
 
 Hunyuan 3D 3.1 is useful for game assets, product concepts, AR previews, and 3D draft workflows that need pro or rapid generation paths.
 
-[Model Page](https://poyo.ai/models/hunyuan-3d-3-1) | [Docs](https://docs.poyo.ai/api-manual/3d-series/hunyuan-3d-3-1) | [Get API Key](https://poyo.ai/dashboard/api-key) | [Pricing](https://poyo.ai/pricing) | [Main Examples](https://github.com/PoyoAPI/poyo-examples)
+[Try on PoYo](https://poyo.ai/models/hunyuan-3d-3-1) | [Get API Key](https://poyo.ai/dashboard/api-key) | [Docs](https://docs.poyo.ai/api-manual/3d-series/hunyuan-3d-3-1) | [Pricing](https://poyo.ai/pricing) | [Main Examples](https://github.com/PoyoAPI/poyo-examples)
 
 ## What This Repo Covers
 
